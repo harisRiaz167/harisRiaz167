@@ -7,7 +7,7 @@ Most of my work sits where LLMs meet messy operational data: tax forms that do n
 ## Selected results
 
 - Automated 1099-DA reconciliation for US crypto tax clients, cutting the work from about 1 day per client to roughly 5 minutes
-- Built a detailed AI CRM for a tax practice handling hundreds of client queries a day, with follow-up tracking and engagement letters generated in minutes instead of 3 to 4 hours per client
+- Built a detailed AI CRM for a tax practice handling hundreds of client queries a day
 - Legal RAG system with hallucination rate reduced from 14% to 3.8% and P95 latency under 1.8 seconds
 - Recruitment scoring that reached 91% agreement with HR decisions and 38% fewer false shortlists
 - Voice screening agent that reduced screening workload by about 70%
