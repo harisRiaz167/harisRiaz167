@@ -16,7 +16,6 @@ Most of my work sits where LLMs meet messy operational data: tax forms that do n
 ## Featured projects
 
 - [AI Visibility Intelligence API](https://github.com/harisRiaz167/ai-visibility-intelligence-api): Flask REST API with three coordinated agents that discover AI-search questions, measure real search and AI-answer visibility, rank opportunities and generate content recommendations. Typed LLM outputs, SQLAlchemy persistence, Docker and CI.
-- [GraphQL LangChain Agent](https://github.com/harisRiaz167/graphql-langchain-agent): LangChain agent that answers natural language questions by building and running GraphQL queries, served with FastAPI and Docker.
 - [Portfolio](https://harisriaz167.github.io/portfolio/): case studies of the systems above, with the numbers behind each one.
 
 Currently building in public: a crypto tax reconciliation toolkit that matches 1099-DA style broker reports against exchange transaction exports and flags missing cost basis and mismatches. It will appear here once the first working version is up.
